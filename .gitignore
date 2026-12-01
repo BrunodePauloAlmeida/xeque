@@ -1,0 +1,8 @@
+/target/
+
+# Local data
+/data/
+*.log
+
+# Windows download marks
+*:Zone.Identifier
